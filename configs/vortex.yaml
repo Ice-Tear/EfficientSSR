@@ -1,0 +1,14 @@
+# Vortex, frame 1. Paths are relative to this file.
+input: ../data/vortex/origin_vortex_0001.dat
+output: ../outputs/vortex-x4
+shape: [128, 128, 128]  # Z, Y, X
+reference: true
+scale: 4
+seed: 12
+epochs: 200
+batch: 8192
+dropout: 0.3
+optimizer: apex
+no_ansa: false
+sugs: true
+fused: true
